@@ -1,6 +1,7 @@
 # Quality control
 
 ## Snapshot counts (30 November 2026)
+- People index: 89 people/entities
 - Family relationship claims: 28
 - Candidate leads: 33
 - Candidate leads with exact-name designation-table matches: 21
