@@ -1,0 +1,34 @@
+record_id,subject_type,subject_name_en,subject_name_fa,authority,date_announced,source_id,record_note
+DES-US24-01,individual,Hamid Khorramdel,حمید خرم‌دل,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-02,individual,Mustafa Bazvand,مصطفی باژوند,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-03,individual,Ali Malek-Shahkoui,علی ملک‌شاهکوهی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-04,individual,Saeed Beheshti-Rad,سعید بهشتی‌راد,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-05,individual,Ali Abdi,علی عبدی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-06,individual,Alireza Babaei Farsani,علیرضا بابایی فارسانی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-07,individual,Ahmad Reza Azadeh,احمدرضا آزاده,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-08,individual,Gholamreza Roshan,غلامرضا روشن,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-09,individual,Yahya Hosseini Panjaki,یحیی حسینی پنجکی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-10,individual,Javad Ghaffarhaddadi,جواد غفارحدادی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-11,individual,Hamid Zareikajosangi,حمید زارعی‌کاجسنگی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-US24-12,individual,Mahmud Baghlani,محمود باغلانی,United States OFAC,2024-09-18,SRC-OFAC-2024-09,Official government designation; not a court judgment
+DES-UK26-01,individual,Eskandar Momeni,اسکندر مؤمنی,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-02,individual,Mohammad Reza Hashemifar,محمدرضا هاشمی‌فر,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-03,individual,Seyed Majid Feiz Jafari,سید مجید فیض جعفری,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-04,individual,Yadollah Bouali,یدالله بوعلی,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-05,individual,Babak Zanjani,بابک زنجانی,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-06,individual,Ahmed Amini,احمد امینی,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-07,individual,Mohammad Ghanbari,محمد قنبری,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-08,individual,Ahmad Darvish Goftar,احمد درویش‌گفتار,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-09,individual,Mehdi Rasakhi,مهدی راسخی,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-UK26-10,individual,Mohammad Zamani,محمد زمانی,United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official government designation; not a court judgment
+DES-OFAC26-01,individual,Nematollah Bagheri,نعمت‌الله باقری,United States OFAC,2026-01-15,SRC-OFAC-2026-01-LIST,Official government designation; OFAC program code IRAN-HR; not a court judgment
+DES-OFAC26-02,individual,Yadollah Bouali,یدالله بوعلی,United States OFAC,2026-01-15,SRC-OFAC-2026-01-LIST,Official government designation; OFAC program code IRAN-HR; not a court judgment
+DES-OFAC26-03,individual,Mohammad Reza Hashemifar,محمدرضا هاشمی‌فر,United States OFAC,2026-01-15,SRC-OFAC-2026-01-LIST,Official government designation; OFAC program code IRAN-HR; not a court judgment
+DES-OFAC26-04,individual,Azizollah Maleki,عزیزالله ملکی,United States OFAC,2026-01-15,SRC-OFAC-2026-01-LIST,Official government designation; OFAC program code IRAN-HR; not a court judgment
+DES-OFAC26-05,individual,Ali Larijani,علی لاریجانی,United States OFAC,2026-01-15,SRC-OFAC-2026-01-PR,Official government designation; OFAC program code IRAN-EO13876, not IRAN-HR; not a court judgment
+DES-EU26JAN-01,individual,Eskandar Momeni,اسکندر مؤمنی,European Union Council,2026-01-29,SRC-EU-2026-01,Official government designation; not a court judgment
+DES-EU26JAN-02,individual,Mohammad Movahedi-Azad,محمد موحدی‌آزاد,European Union Council,2026-01-29,SRC-EU-2026-01,Official government designation; not a court judgment
+DES-EU26JAN-03,individual,Iman Afshari,ایمان افشاری,European Union Council,2026-01-29,SRC-EU-2026-01,Official government designation; not a court judgment
+DES-EU26JUL-01,individual,Nima Salehi,نیما صالحی,European Union Council,2026-07-24,SRC-EU-2026-07,Official government designation; not a court judgment
+DES-OFAC-TAEB-01,individual,Hossein Taeb,حسین طائب,United States OFAC; State Department,2022-03-18,SRC-STATE-2022-221;SRC-OFAC-TAEB,State Section 221 determination and OFAC live list record; not a court judgment
+DES-UK26-ENTITY-01,entity,Law Enforcement Forces of the Islamic Republic of Iran (FARAJA),فرماندهی انتظامی جمهوری اسلامی ایران (فراجا),United Kingdom FCDO,2026-02-02,SRC-UK-2026-02,Official entity designation; not an individual
