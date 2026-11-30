@@ -1,0 +1,34 @@
+lead_id,name_en,name_fa,lead_category,lead_status,evidence_note,source_id
+LEAD-001,Eskandar Momeni,اسکندر مؤمنی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-002,Mohammad Movahedi-Azad,محمد موحدی‌آزاد,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-003,Iman Afshari,ایمان افشاری,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-004,Ali Akbar Pour-Jamshidian,علی‌اکبر پورجمشیدیان,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-005,Gholam Ali Mohammadi,غلامعلی محمدی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-006,Yadollah Bouali,یدالله بوعلی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-007,Nematollah Bagheri,نعمت‌الله باقری,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-008,Azizollah Maleki,عزیزالله ملکی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-009,Seyed Majid Feiz Jafari,سید مجید فیض جعفری,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-010,Mohammad Reza Hashemifar,محمدرضا هاشمی‌فر,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-011,Ali Shirazi,علی شیرازی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-012,Hashem Ghiasi,هاشم غیاثی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-013,Seyed Ghassem Qureshi,سید قاسم قریشی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-014,Ahmad Bigdeli,احمد بیگدلی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-015,Hossein Yekta,حسین یکتا,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-016,Mostafa Narimani,مصطفی ناریمانی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-017,Abolfazl Ameri Shahrabi,ابوالفضل عامری شهرابی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-018,Mehdi Rasekhi,مهدی راسخی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; transliteration not merged with UK-listed Mehdi Rasakhi pending identity verification,SRC-CHAT-DRAFT-001
+LEAD-019,Mohammad-Reza Amoozad,محمدرضا عموزاد,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-020,Mohammad-Reza Tavakoli,محمدرضا توکلی,candidate_for_source_review,source_limited,Name retained from a prior conversational candidate list; no independent primary source attached,SRC-CHAT-DRAFT-001
+LEAD-021,Nima Salehi,نیما صالحی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-022,Hamid Khorramdel,حمید خرم‌دل,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-023,Mustafa Bazvand,مصطفی باژوند,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-024,Ali Malek-Shahkoui,علی ملک‌شاهکوهی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-025,Saeed Beheshti-Rad,سعید بهشتی‌راد,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-026,Ali Abdi,علی عبدی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-027,Alireza Babaei Farsani,علیرضا بابایی فارسانی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-028,Ahmad Reza Azadeh,احمدرضا آزاده,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-029,Gholamreza Roshan,غلامرضا روشن,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-030,Yahya Hosseini Panjaki,یحیی حسینی پنجکی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-031,Javad Ghaffarhaddadi,جواد غفارحدادی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-032,Hamid Zareikajosangi,حمید زارعی‌کاجسنگی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
+LEAD-033,Mahmud Baghlani,محمود باغلانی,candidate_for_source_review,official_designation_record_present,Exact-name match in designation_records.csv; designation is not a court judgment,SRC-CHAT-DRAFT-001
