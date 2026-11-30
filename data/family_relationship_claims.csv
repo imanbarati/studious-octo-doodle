@@ -1,0 +1,29 @@
+relationship_id,person_name_en,person_name_fa,related_person_name_en,related_person_name_fa,relationship_type,role_or_position_claimed_in_user_message,verification_status,source_id
+REL-001,Shahab al-Din Eshraqi,شهاب‌الدین اشراقی,Ruhollah Khomeini,روح‌الله خمینی,son-in-law,Head of Khomeini's office,source_limited,SRC-USER-001
+REL-002,Mahmoud Boroujerdi,محمود بروجردی,Ruhollah Khomeini,روح‌الله خمینی,son-in-law,Deputy Minister of Higher Education; Ambassador to Finland,source_limited,SRC-USER-001
+REL-003,Mohammad Javad Ejeyi,محمدجواد اژه‌ای,Mohammad Beheshti,محمد بهشتی,son-in-law,Minister of State; head of the State Welfare Organization,source_limited,SRC-USER-001
+REL-004,Mohammad Hossein Bani-Asadi,محمدحسین بنی‌اسدی,Mehdi Bazargan,مهدی بازرگان,son-in-law,Minister of State in the Interim Government,source_limited,SRC-USER-001
+REL-005,Mohammad Pishgahifard,محمد پیشگاهی‌فرد,Mohammad Mofatteh,محمد مفتح,son-in-law,Senior member of the Islamic Republican Party,source_limited,SRC-USER-001
+REL-006,Ali Akbar Nategh-Nouri,علی‌اکبر ناطق نوری,Hashem Rasouli Mahallati,هاشم رسولی محلاتی,son-in-law,Interior Minister; Speaker of Parliament,source_limited,SRC-USER-001
+REL-007,Abbas Akhoundi,عباس آخوندی,Hashem Rasouli Mahallati,هاشم رسولی محلاتی,son-in-law,Minister of Roads and Urban Development,source_limited,SRC-USER-001
+REL-008,Mohammad Ali Shahidi Mahallati,محمدعلی شهیدی محلاتی,Hashem Rasouli Mahallati,هاشم رسولی محلاتی,son-in-law,Head of the Foundation of Martyrs and Veterans Affairs,source_limited,SRC-USER-001
+REL-009,Mohammad Hasan Qorhi,محمدحسن قرهی,Hashem Rasouli Mahallati,هاشم رسولی محلاتی,son-in-law,Member of the offices of Ruhollah Khomeini and Ali Khamenei,source_limited,SRC-USER-001
+REL-010,Ali Larijani,علی لاریجانی,Morteza Motahhari,مرتضی مطهری,son-in-law,Secretary of the Supreme National Security Council; Speaker of Parliament,source_limited,SRC-USER-001
+REL-011,Ebrahim Raisi,سید ابراهیم رئیسی,Ahmad Alamolhoda,احمد علم‌الهدی,son-in-law,Head of the Judiciary; President of Iran,source_limited,SRC-USER-001
+REL-012,Kazem Gharibabadi,کاظم غریب‌آبادی,Mohammad Bagher Zolghadr,محمدباقر ذوالقدر,son-in-law,Permanent Representative in Vienna / international organisations,source_limited,SRC-USER-001
+REL-013,Mehrdad Bazrpash,مهرداد بذرپاش,Alireza Ali-Ahmadi,علیرضا علی‌احمدی,son-in-law,Minister of Roads and Urban Development; head of the Supreme Audit Court,source_limited,SRC-USER-001
+REL-014,Mohammad Mehdi Ahmadi,محمدمهدی احمدی,Mohsen Rezaei,محسن رضایی,son-in-law,Managing Director of Bank Shahr,source_limited,SRC-USER-001
+REL-015,Kambiz Mehdi-Zadeh Farsad,کامبیز مهدی‌زاده‌فرساد,Hassan Rouhani,حسن روحانی,son-in-law,"Deputy Minister of Industry, Mine and Trade; head of Geological Survey",source_limited,SRC-USER-001
+REL-016,Mehdi Khorshidi Azad,مهدی خورشیدی آزاد,Mahmoud Ahmadinejad,محمود احمدی‌نژاد,son-in-law,Head of the National Standards Organization,source_limited,SRC-USER-001
+REL-017,Hossein Mirkhalili,حسین میرخلیلی,Ahmad Khatami,احمد خاتمی,son-in-law,Head of the office of the Plan and Budget Organization,source_limited,SRC-USER-001
+REL-018,Hossein Heydari,حسین حیدری,Alireza Zakani,علیرضا زاکانی,son-in-law,Adviser and special assistant to the Tehran mayor,source_limited,SRC-USER-001
+REL-019,Hassan Majidi,حسن مجیدی,Masoud Pezeshkian,مسعود پزشکیان,son-in-law,Held deputy-level roles in the Pezeshkian administration,source_limited,SRC-USER-001
+REL-020,Vahid Khavei,وحید خاوه‌ای,Esmail Ahmadi-Moghaddam,اسماعیل احمدی‌مقدم,son-in-law,Managing Director of the Alavi Foundation,source_limited,SRC-USER-001
+REL-021,Seyed Hasan Mirmohammadali,سید حسن میرمحمدعلی,Ali Shamkhani,علی شمخانی,son-in-law,Active in construction and real estate,source_limited,SRC-USER-001
+REL-022,Mehdi Erfanati,مهدی عرفاتی,Ali Shamkhani,علی شمخانی,son-in-law,Marriage reportedly in 1403 Solar Hijri,source_limited,SRC-USER-001
+REL-023,Hamidreza Afrashteh,حمیدرضا افراشته,Parvin Ahmadinejad,پروین احمدی‌نژاد,son-in-law,Deputy for provincial affairs in the presidential institution,source_limited,SRC-USER-001
+REL-024,Mohammad Javad Mohammad-Golpayegani,محمدجواد محمدی گلپایگانی,Ali Khamenei,علی خامنه‌ای,son-in-law,Described as son of the Supreme Leader's chief of staff,source_limited,SRC-USER-001
+REL-025,Mesbaholhoda Bagheri Kani,مصباح‌الهدی باقری کنی,Ali Khamenei,علی خامنه‌ای,son-in-law,Faculty member at Imam Sadiq University,source_limited,SRC-USER-001
+REL-026,Hamid Lahouti Ashkouri,حمید لاهوتی اشکوری,Akbar Hashemi Rafsanjani,اکبر هاشمی رفسنجانی,son-in-law,"Physician at Akhtar Hospital, affiliated with Mostazafan Foundation",source_limited,SRC-USER-001
+REL-027,Saeed Lahouti Ashkouri,سعید لاهوتی اشکوری,Akbar Hashemi Rafsanjani,اکبر هاشمی رفسنجانی,son-in-law,"Physician at Akhtar Hospital, affiliated with Mostazafan Foundation",source_limited,SRC-USER-001
+REL-028,Hossein Taeb,حسین طائب,Seyed Ali Akbar Hosseini,سیدعلی‌اکبر حسینی,son-in-law,Religious speaker known as 'Hosseini Akhlaq dar Khaneh',source_limited,SRC-USER-001
