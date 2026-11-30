@@ -8,10 +8,12 @@ A research dataset covering Iranian government human-rights designations and use
 
 | File | Contents |
 |---|---|
+| `data/people.csv` | Searchable index of **89** unique people and entities across the tables. |
 | `data/family_relationship_claims.csv` | All **28** family-relationship claims from the user's original list. Every relationship is labelled `source_limited`. |
 | `data/candidate_leads.csv` | All **33** names from the earlier candidate roster. **21** have exact-name matches in the designation register; **12** remain `source_limited`. |
 | `data/designation_records.csv` | **33** authority-specific records: 32 individual records and one organisational record. Multiple authorities can list the same person. |
 | `data/sources.csv` | Official source URLs and provenance notes. |
+| `VALIDATION.json` | Snapshot counts and known limitations. |
 
 ## Status vocabulary
 
