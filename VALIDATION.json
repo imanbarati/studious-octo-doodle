@@ -1,0 +1,18 @@
+{
+  "snapshot_date": "2026-11-30",
+  "family_relationship_claims": 28,
+  "source_limited_family_relationship_claims": 28,
+  "candidate_leads": 33,
+  "official_designation_record_name_matches": 21,
+  "source_limited_candidate_leads": 12,
+  "designation_records": 33,
+  "individual_designation_records": 32,
+  "entity_designation_records": 1,
+  "source_and_provenance_records": 12,
+  "limitations": [
+    "Family relationships are transcribed from user submission and are source_limited.",
+    "Candidate leads originate in a conversational draft; source_limited entries are not established facts.",
+    "Official designations are administrative measures, not criminal convictions.",
+    "Name matching is transliteration-sensitive; do not merge variants without identity evidence."
+  ]
+}
