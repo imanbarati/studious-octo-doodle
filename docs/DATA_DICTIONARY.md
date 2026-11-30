@@ -1,5 +1,10 @@
 # Data dictionary
 
+## data/people.csv
+- `person_id`: stable person/entity index identifier.
+- `name_en`, `name_fa`: English and Persian-script names.
+- `record_categories`: semicolon-separated links to roles in the other tables; this is an index, not an allegation.
+
 ## data/family_relationship_claims.csv
 - `relationship_id`: stable claim identifier.
 - `person_name_en`, `person_name_fa`: name as entered in English/Persian script.
