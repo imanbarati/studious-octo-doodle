@@ -1,0 +1,90 @@
+person_id,name_en,name_fa,record_categories
+PER-001,Shahab al-Din Eshraqi,شهاب‌الدین اشراقی,relationship-subject
+PER-002,Ruhollah Khomeini,روح‌الله خمینی,in-law/reference-person
+PER-003,Mahmoud Boroujerdi,محمود بروجردی,relationship-subject
+PER-004,Mohammad Javad Ejeyi,محمدجواد اژه‌ای,relationship-subject
+PER-005,Mohammad Beheshti,محمد بهشتی,in-law/reference-person
+PER-006,Mohammad Hossein Bani-Asadi,محمدحسین بنی‌اسدی,relationship-subject
+PER-007,Mehdi Bazargan,مهدی بازرگان,in-law/reference-person
+PER-008,Mohammad Pishgahifard,محمد پیشگاهی‌فرد,relationship-subject
+PER-009,Mohammad Mofatteh,محمد مفتح,in-law/reference-person
+PER-010,Ali Akbar Nategh-Nouri,علی‌اکبر ناطق نوری,relationship-subject
+PER-011,Hashem Rasouli Mahallati,هاشم رسولی محلاتی,in-law/reference-person
+PER-012,Abbas Akhoundi,عباس آخوندی,relationship-subject
+PER-013,Mohammad Ali Shahidi Mahallati,محمدعلی شهیدی محلاتی,relationship-subject
+PER-014,Mohammad Hasan Qorhi,محمدحسن قرهی,relationship-subject
+PER-015,Ali Larijani,علی لاریجانی,designation-target;relationship-subject
+PER-016,Morteza Motahhari,مرتضی مطهری,in-law/reference-person
+PER-017,Ebrahim Raisi,سید ابراهیم رئیسی,relationship-subject
+PER-018,Ahmad Alamolhoda,احمد علم‌الهدی,in-law/reference-person
+PER-019,Kazem Gharibabadi,کاظم غریب‌آبادی,relationship-subject
+PER-020,Mohammad Bagher Zolghadr,محمدباقر ذوالقدر,in-law/reference-person
+PER-021,Mehrdad Bazrpash,مهرداد بذرپاش,relationship-subject
+PER-022,Alireza Ali-Ahmadi,علیرضا علی‌احمدی,in-law/reference-person
+PER-023,Mohammad Mehdi Ahmadi,محمدمهدی احمدی,relationship-subject
+PER-024,Mohsen Rezaei,محسن رضایی,in-law/reference-person
+PER-025,Kambiz Mehdi-Zadeh Farsad,کامبیز مهدی‌زاده‌فرساد,relationship-subject
+PER-026,Hassan Rouhani,حسن روحانی,in-law/reference-person
+PER-027,Mehdi Khorshidi Azad,مهدی خورشیدی آزاد,relationship-subject
+PER-028,Mahmoud Ahmadinejad,محمود احمدی‌نژاد,in-law/reference-person
+PER-029,Hossein Mirkhalili,حسین میرخلیلی,relationship-subject
+PER-030,Ahmad Khatami,احمد خاتمی,in-law/reference-person
+PER-031,Hossein Heydari,حسین حیدری,relationship-subject
+PER-032,Alireza Zakani,علیرضا زاکانی,in-law/reference-person
+PER-033,Hassan Majidi,حسن مجیدی,relationship-subject
+PER-034,Masoud Pezeshkian,مسعود پزشکیان,in-law/reference-person
+PER-035,Vahid Khavei,وحید خاوه‌ای,relationship-subject
+PER-036,Esmail Ahmadi-Moghaddam,اسماعیل احمدی‌مقدم,in-law/reference-person
+PER-037,Seyed Hasan Mirmohammadali,سید حسن میرمحمدعلی,relationship-subject
+PER-038,Ali Shamkhani,علی شمخانی,in-law/reference-person
+PER-039,Mehdi Erfanati,مهدی عرفاتی,relationship-subject
+PER-040,Hamidreza Afrashteh,حمیدرضا افراشته,relationship-subject
+PER-041,Parvin Ahmadinejad,پروین احمدی‌نژاد,in-law/reference-person
+PER-042,Mohammad Javad Mohammad-Golpayegani,محمدجواد محمدی گلپایگانی,relationship-subject
+PER-043,Ali Khamenei,علی خامنه‌ای,in-law/reference-person
+PER-044,Mesbaholhoda Bagheri Kani,مصباح‌الهدی باقری کنی,relationship-subject
+PER-045,Hamid Lahouti Ashkouri,حمید لاهوتی اشکوری,relationship-subject
+PER-046,Akbar Hashemi Rafsanjani,اکبر هاشمی رفسنجانی,in-law/reference-person
+PER-047,Saeed Lahouti Ashkouri,سعید لاهوتی اشکوری,relationship-subject
+PER-048,Hossein Taeb,حسین طائب,designation-target;relationship-subject
+PER-049,Seyed Ali Akbar Hosseini,سیدعلی‌اکبر حسینی,in-law/reference-person
+PER-050,Hamid Khorramdel,حمید خرم‌دل,candidate-lead;designation-target
+PER-051,Mustafa Bazvand,مصطفی باژوند,candidate-lead;designation-target
+PER-052,Ali Malek-Shahkoui,علی ملک‌شاهکوهی,candidate-lead;designation-target
+PER-053,Saeed Beheshti-Rad,سعید بهشتی‌راد,candidate-lead;designation-target
+PER-054,Ali Abdi,علی عبدی,candidate-lead;designation-target
+PER-055,Alireza Babaei Farsani,علیرضا بابایی فارسانی,candidate-lead;designation-target
+PER-056,Ahmad Reza Azadeh,احمدرضا آزاده,candidate-lead;designation-target
+PER-057,Gholamreza Roshan,غلامرضا روشن,candidate-lead;designation-target
+PER-058,Yahya Hosseini Panjaki,یحیی حسینی پنجکی,candidate-lead;designation-target
+PER-059,Javad Ghaffarhaddadi,جواد غفارحدادی,candidate-lead;designation-target
+PER-060,Hamid Zareikajosangi,حمید زارعی‌کاجسنگی,candidate-lead;designation-target
+PER-061,Mahmud Baghlani,محمود باغلانی,candidate-lead;designation-target
+PER-062,Eskandar Momeni,اسکندر مؤمنی,candidate-lead;designation-target
+PER-063,Mohammad Reza Hashemifar,محمدرضا هاشمی‌فر,candidate-lead;designation-target
+PER-064,Seyed Majid Feiz Jafari,سید مجید فیض جعفری,candidate-lead;designation-target
+PER-065,Yadollah Bouali,یدالله بوعلی,candidate-lead;designation-target
+PER-066,Babak Zanjani,بابک زنجانی,designation-target
+PER-067,Ahmed Amini,احمد امینی,designation-target
+PER-068,Mohammad Ghanbari,محمد قنبری,designation-target
+PER-069,Ahmad Darvish Goftar,احمد درویش‌گفتار,designation-target
+PER-070,Mehdi Rasakhi,مهدی راسخی,designation-target
+PER-071,Mohammad Zamani,محمد زمانی,designation-target
+PER-072,Nematollah Bagheri,نعمت‌الله باقری,candidate-lead;designation-target
+PER-073,Azizollah Maleki,عزیزالله ملکی,candidate-lead;designation-target
+PER-074,Mohammad Movahedi-Azad,محمد موحدی‌آزاد,candidate-lead;designation-target
+PER-075,Iman Afshari,ایمان افشاری,candidate-lead;designation-target
+PER-076,Nima Salehi,نیما صالحی,candidate-lead;designation-target
+PER-077,Law Enforcement Forces of the Islamic Republic of Iran (FARAJA),فرماندهی انتظامی جمهوری اسلامی ایران (فراجا),designation-target
+PER-078,Ali Akbar Pour-Jamshidian,علی‌اکبر پورجمشیدیان,candidate-lead-source-review
+PER-079,Gholam Ali Mohammadi,غلامعلی محمدی,candidate-lead-source-review
+PER-080,Ali Shirazi,علی شیرازی,candidate-lead-source-review
+PER-081,Hashem Ghiasi,هاشم غیاثی,candidate-lead-source-review
+PER-082,Seyed Ghassem Qureshi,سید قاسم قریشی,candidate-lead-source-review
+PER-083,Ahmad Bigdeli,احمد بیگدلی,candidate-lead-source-review
+PER-084,Hossein Yekta,حسین یکتا,candidate-lead-source-review
+PER-085,Mostafa Narimani,مصطفی ناریمانی,candidate-lead-source-review
+PER-086,Abolfazl Ameri Shahrabi,ابوالفضل عامری شهرابی,candidate-lead-source-review
+PER-087,Mehdi Rasekhi,مهدی راسخی,candidate-lead-source-review
+PER-088,Mohammad-Reza Amoozad,محمدرضا عموزاد,candidate-lead-source-review
+PER-089,Mohammad-Reza Tavakoli,محمدرضا توکلی,candidate-lead-source-review
